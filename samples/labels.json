@@ -1,0 +1,52 @@
+[
+  {
+    "line": 1,
+    "rules": []
+  },
+  {
+    "line": 2,
+    "rules": [
+      "LS-001"
+    ]
+  },
+  {
+    "line": 3,
+    "rules": [
+      "LS-002"
+    ]
+  },
+  {
+    "line": 4,
+    "rules": [
+      "LS-003"
+    ]
+  },
+  {
+    "line": 5,
+    "rules": []
+  },
+  {
+    "line": 6,
+    "rules": []
+  },
+  {
+    "line": 7,
+    "rules": []
+  },
+  {
+    "line": 8,
+    "rules": [
+      "LS-003"
+    ]
+  },
+  {
+    "line": 9,
+    "rules": [
+      "LS-002"
+    ]
+  },
+  {
+    "line": 10,
+    "rules": []
+  }
+]

@@ -1,0 +1,21 @@
+- id: LS-001
+  category: A01
+  severity: high
+  field: target
+  pattern: '(?:\.\.[/\\])'
+  description: Possible path traversal attempt
+  remediation: Restrict file access to an approved directory and validate canonical paths.
+- id: LS-002
+  category: A03
+  severity: high
+  field: target
+  pattern: '\bunion[\s+]+(?:all[\s+]+)?select\b|\b(?:or|and)[\s+]+\d+[\s+]*=[\s+]*\d+\b'
+  description: Possible SQL injection attempt
+  remediation: Use parameterized queries and validate input types.
+- id: LS-003
+  category: A05
+  severity: medium
+  field: path
+  pattern: '(?:^|/)(?:\.env(?:\.[\w-]+)?|\.git|phpinfo\.php)(?:/|$)'
+  description: Sensitive file or configuration probe
+  remediation: Deny public access to configuration files and remove debug endpoints.

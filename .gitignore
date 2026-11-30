@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.jsonl
+*.log
+!samples/access.log
